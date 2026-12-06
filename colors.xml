@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="positive">#2E7D32</color>
+    <color name="negative">#C62828</color>
+    <color name="background_cat">#1565C0</color>
+    <color name="silence">#546E7A</color>
+    <color name="rec_red">#D32F2F</color>
+    <color name="rec_bg">#FFEBEE</color>
+    <color name="idle_bg">#FAFAFA</color>
+    <color name="primary">#3F51B5</color>
+    <color name="launcher_bg">#1A237E</color>
+    <color name="white">#FFFFFF</color>
+</resources>
